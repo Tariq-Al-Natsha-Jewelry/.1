@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مجوهرات طارق النتشة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --bg-color: #0b0c10;
+            --card-bg: #141722;
+            --gold-glow: #e5c158;
+            --gold-dark: #b8860b;
+            --text-color: #e0e0e0;
+            --neon-shadow: 0 0 10px rgba(229, 193, 88, 0.2), 0 0 20px rgba(229, 193, 88, 0.1);
+            --neon-bright: 0 0 15px rgba(229, 193, 88, 0.6);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Cairo', sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* الهيدر والبصمة الإبداعية */
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(to bottom, #000000, var(--bg-color));
+            border-bottom: 1px solid rgba(229, 193, 88, 0.1);
+        }
+
+        .logo-title {
+            font-family: 'Reem Kufi', sans-serif;
+            font-size: 2.5rem;
+            color: #ffffff;
+            text-shadow: var(--neon-bright);
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--gold-glow);
+            letter-spacing: 1px;
+            font-weight: 300;
+        }
+
+        /* الحاوية الرئيسية */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* قسم الصورة الترحيبية */
+        .shop-hero {
+            position: relative;
+            width: 100%;
+            max-height: 450px;
+            border-radius: 15px;
+            overflow: hidden;
+            margin-bottom: 40px;
+            box-shadow: var(--neon-shadow);
+            border: 1px solid rgba(229, 193, 88, 0.15);
+        }
+
+        .shop-hero img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            opacity: 0.85;
+            filter: brightness(0.9) contrast(1.1);
+        }
+
+        /* العنصر المشترك للعناوين الفرعية */
+        .section-title {
+            font-family: 'Reem Kufi', sans-serif;
+            font-size: 1.8rem;
+            color: #ffffff;
+            margin-bottom: 25px;
+            text-align: center;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 2px;
+            background: var(--gold-glow);
+            margin: 10px auto 0;
+            box-shadow: var(--neon-bright);
+        }
+
+        /* قسم الفروع والفرع الوحيد */
+        .branches-section {
+            margin-bottom: 50px;
+        }
+
+        .branch-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            border: 1px solid rgba(229, 193, 88, 0.1);
+            box-shadow: var(--neon-shadow);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .branch-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--gold-glow);
+        }
+
+        .branch-card h3 {
+            color: #ffffff;
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+
+        .establishment-year {
+            display: inline-block;
+            background: rgba(229, 193, 88, 0.1);
+            color: var(--gold-glow);
+            padding: 4px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            border: 1px solid rgba(229, 193, 88, 0.2);
+        }
+
+        .location-details p {
+            margin: 8px 0;
+            font-size: 1.05rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .location-details i {
+            color: var(--gold-glow);
+        }
+
+        /* أقسام طاقم العمل */
+        .staff-section {
+            margin-bottom: 50px;
+        }
+
+        .staff-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-bottom: 35px;
+        }
+
+        .staff-card {
+            background: rgba(20, 23, 34, 0.7);
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            border-right: 3px solid var(--gold-dark);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+
+        .staff-card:hover {
+            border-right-color: var(--gold-glow);
+            background: var(--card-bg);
+            box-shadow: var(--neon-shadow);
+        }
+
+        .staff-name {
+            font-weight: 600;
+            font-size: 1.15rem;
+            color: #ffffff;
+            margin-bottom: 5px;
+        }
+
+        .staff-role {
+            font-size: 0.9rem;
+            color: var(--gold-glow);
+            opacity: 0.9;
+        }
+
+        /* مواقع التواصل الاجتماعي */
+        .social-section {
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 20px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .social-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            border-radius: 50px;
+            background: var(--card-bg);
+            color: var(--text-color);
+            text-decoration: none;
+            font-size: 1.3rem;
+            border: 1px solid rgba(229, 193, 88, 0.1);
+            transition: all 0.3s ease;
+            box-shadow: var(--neon-shadow);
+        }
+
+        .social-btn:hover {
+            color: #000000;
+            background: var(--gold-glow);
+            box-shadow: var(--neon-bright);
+            transform: scale(1.1);
+        }
+
+        /* تذييل الصفحة */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.4);
+            border-top: 1px solid rgba(229, 193, 88, 0.05);
+        }
+
+        /* تحسينات إضافية لتوافق تام مع الجوال */
+        @media (max-width: 600px) {
+            .logo-title {
+                font-size: 2rem;
+            }
+            .section-title {
+                font-size: 1.5rem;
+            }
+            .branch-card {
+                padding: 20px;
+            }
+            .staff-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="logo-title">مجوهرات طارق النتشة</h1>
+        <p class="subtitle">أصالة، فخامة، وتميُّز</p>
+    </header>
+
+    <div class="container">
+
+        <div class="shop-hero">
+            <img src="473594546_1003610008476921_3518852908974705017_n.jpg" alt="واجهة مجوهرات طارق النتشة">
+        </div>
+
+        <section class="branches-section">
+            <h2 class="section-title">فروعنا</h2>
+            <div class="branch-card">
+                <h3>الفرع الرئيسي الوحيد</h3>
+                <span class="establishment-year">في خدمتكم منذ عام 1990</span>
+                <div class="location-details">
+                    <p><i class="fas fa-map-marker-alt"></i> <span>الكرك</span></p>
+                    <p><i class="fas fa-road"></i> <span>شارع الذهب</span></p>
+                    <p><i class="fas fa-hospital"></i> <span>شارع المستشفى الإيطالي</span></p>
+                    <p><i class="fas fa-store"></i> <span>سوق الصاغة</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="staff-section">
+            <h2 class="section-title">طاقم الإدارة والعمل بالمحل</h2>
+            <div class="staff-grid">
+                <div class="staff-card">
+                    <div class="staff-name">طارق النتشة</div>
+                    <div class="staff-role">المدير</div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-name">محمد النتشة</div>
+                    <div class="staff-role">مدير</div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-name">عيسى محمد</div>
+                    <div class="staff-role">موظف</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="staff-section">
+            <h2 class="section-title">الموظفين الإلكترونيين</h2>
+            <div class="staff-grid">
+                <div class="staff-card" style="border-right-color: #a47814;">
+                    <div class="staff-name">مصطفى النتشة</div>
+                    <div class="staff-role">موظف إلكتروني</div>
+                </div>
+                <div class="staff-card" style="border-right-color: #a47814;">
+                    <div class="staff-name">رؤى النتشة</div>
+                    <div class="staff-role">موظفة إلكترونية</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="social-section">
+            <h2 class="section-title">تواصلوا معنا عبر منصاتنا</h2>
+            <div class="social-links">
+                <a href="https://www.facebook.com/share/1H16CxF5bj/" target="_blank" class="social-btn" title="فيسبوك">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.instagram.com/tareqalnatcheh?igsh=d2hicXg2eDBzNmEx" target="_blank" class="social-btn" title="انستقرام">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://youtube.com/channel/UCH2H5AdOLdo-qrk0H1l0SHg?si=u0n8FEVdp74oFVxA" target="_blank" class="social-btn" title="يوتيوب">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 مجوهرات طارق النتشة. جميع الحقوق محفوظة.</p>
+    </footer>
+
+</body>
+</html>
